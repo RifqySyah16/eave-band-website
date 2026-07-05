@@ -15,7 +15,7 @@ export function AboutSection() {
         </div>
         <div className={styles.imageContainer}>
           <div className={styles.imagePlaceholder}>
-            <img src="/EAVE.PNG" alt="EAVE Band" className={styles.aboutImage} />
+            <img src="/logo.png" alt="EAVE Band" className={styles.aboutImage} />
           </div>
         </div>
       </div>

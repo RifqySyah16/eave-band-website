@@ -5,7 +5,7 @@ export function Navbar() {
     <nav className={styles.navbar}>
       <div className={`container ${styles.navContent}`}>
         <a href="#" className={styles.brand}>
-          <img src="/EAVE.PNG" alt="EAVE Logo" className={styles.brandLogo} />
+          <img src="/logo.png" alt="EAVE Logo" className={styles.brandLogo} />
         </a>
         <div className={styles.links}>
           <a href="#about" className={styles.link}>About</a>
