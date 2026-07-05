@@ -1,0 +1,82 @@
+.footer {
+  background-color: #050608;
+  padding: var(--spacing-2xl) 0 var(--spacing-lg);
+  border-top: 1px solid rgba(248, 250, 252, 0.05);
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.brandSection {
+  max-width: 400px;
+}
+
+.brandName {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-sm);
+}
+
+.tagline {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+.socialSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.socialTitle {
+  font-size: 1.1rem;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.socialLinks {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.socialIcon {
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.socialIcon:hover {
+  color: var(--color-accent);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.copyright {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid rgba(248, 250, 252, 0.05);
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    flex-direction: column;
+  }
+}
